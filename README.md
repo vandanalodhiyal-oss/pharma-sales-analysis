@@ -10,12 +10,19 @@ End-to-end Data Analytics case study analyzing **8 ATC medicine categories** (`1
 
 ## Dashboard Walkthrough (4 Pages)
 1. **Executive Overview:** Headline KPIs, yearly trend, category share, monthly seasonality, and top categories bar.
+
 ![Executive Overview](executive_overview.jpeg)
+
 2. **Category & Seasonality:** Pareto combo chart, yearly comparison, and gradient seasonality matrix.
+
 ![Category & Seasonality](category_seasonality.jpeg)
+
 3. **Weekday & Hourly Demand:** Day-of-week column chart, hourly curve, and weekday vs weekend split.
+
 ![Weekday & Hourly Demand](weekday_hourly_demand.jpeg)
+
 4. **Summary & Actions:** Core inventory, seasonal supply, weekend staffing, and data quality recommendations.
+
 ![Summary & Actions](summary_action.jpeg)
 
 ## Pipeline & Cross-Verification
